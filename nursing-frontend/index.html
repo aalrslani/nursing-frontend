@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - نظام إدارة المهام</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-card">
+            <div class="logo">
+                <h1>🏥</h1>
+                <h2>نظام إدارة مهام التمريض</h2>
+                <p>Nursing Tasks Management System</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني | Email</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="admin@hospital.com"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">كلمة المرور | Password</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="••••••••"
+                        required
+                    >
+                </div>
+
+                <div id="errorMessage" class="error-message" style="display: none;"></div>
+
+                <button type="submit" class="btn btn-primary" id="loginBtn">
+                    <span id="loginBtnText">تسجيل الدخول | Login</span>
+                    <span id="loginBtnLoading" style="display: none;">جاري التحميل...</span>
+                </button>
+            </form>
+
+            <div class="demo-accounts">
+                <p><strong>حسابات تجريبية | Demo Accounts:</strong></p>
+                <div class="demo-grid">
+                    <div class="demo-account" onclick="fillLogin('admin@hospital.com', 'admin123')">
+                        <strong>المدير | Admin</strong>
+                        <small>admin@hospital.com</small>
+                    </div>
+                    <div class="demo-account" onclick="fillLogin('ahmed@hospital.com', 'password123')">
+                        <strong>د. أحمد</strong>
+                        <small>ahmed@hospital.com</small>
+                    </div>
+                    <div class="demo-account" onclick="fillLogin('fatima@hospital.com', 'password123')">
+                        <strong>أ. فاطمة</strong>
+                        <small>fatima@hospital.com</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>مستشفى الملك سعود الطبية © 2026 | King Saud Medical City</p>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
